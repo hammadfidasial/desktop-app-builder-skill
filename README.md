@@ -2,7 +2,7 @@
 
 Turn a small desktop workflow into an Electron app with installable builds.
 
-**Maintained by [Hammad Hussain](https://hammadfidasial.github.io/)** · [Open the skill](SKILL.md) · [MIT License](LICENSE)
+**Maintained by [Hammad Hussain](https://hammadfidasial.github.io/)** · [Open the skill](SKILL.md) · [Download SKILL.md](https://raw.githubusercontent.com/hammadfidasial/desktop-app-builder-skill/main/SKILL.md) · [MIT License](LICENSE)
 
 ```mermaid
 flowchart TD
@@ -34,6 +34,14 @@ The skill file is free. Agent access, paid APIs, and installer signing may have 
 
 ## Install this skill
 
-Download [SKILL.md](SKILL.md) and save it inside your project at `.claude/skills/desktop-app-builder/SKILL.md`. Open the project in Claude Code and ask it to use `desktop-app-builder`. For manual use with another assistant, attach the file and ask the assistant to follow it for the current task.
+Download the [raw SKILL.md](https://raw.githubusercontent.com/hammadfidasial/desktop-app-builder-skill/main/SKILL.md) and save it inside your project at `.claude/skills/desktop-app-builder/SKILL.md`. Open the project in Claude Code and ask it to use `desktop-app-builder`. For manual use with another assistant, attach the file and ask the assistant to follow it for the current task.
 
 The MIT license covers the files published here. External tools and starter projects retain their own licenses and terms.
+
+## Explore more skills
+
+[Browse Hammad Hussain’s skill collection](https://hammadfidasial.github.io/#open-source-skills) · [GitHub profile](https://github.com/hammadfidasial)
+
+- [SEO Content Writing Playbook](https://github.com/hammadfidasial/seo-content-writing-playbook#readme) — Turn a search query into a content brief, draft, or on-page audit.
+- [Claude Web Design Stack](https://github.com/hammadfidasial/claude-web-design-stack-skill#readme) — Build a site with Claude Code and check desktop and mobile layouts with Playwright.
+- [Zero-Cost Job Automation Skill](https://github.com/hammadfidasial/zero-cost-job-automation-skill#readme) — Set up a Google Sheets job tracker and prepare Gmail drafts and portal application kits for review.
