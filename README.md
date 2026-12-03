@@ -1,3 +1,7 @@
+<a href="https://hammadfidasial.github.io/">
+  <img src="https://raw.githubusercontent.com/hammadfidasial/hammadfidasial/main/assets/editorial/profile-official-site.svg" width="100%" alt="Hammad Hussain’s portfolio">
+</a>
+
 # Desktop App Builder
 
 Turn a small desktop workflow into an Electron app with installable builds.
